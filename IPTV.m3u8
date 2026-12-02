@@ -2,7 +2,30 @@
 #EXTVLCOPT:http-referrer=http://wiki.videolan.org
 #EXTVLCOPT:http-user-agent=VLC/3.0.2.LibVLC/3.0.2
 #EXTVLCOPT:network-caching=1000
-https://raw.githubusercontent.com/TeamTYHBoss/IPTV/refs/heads/main/IPTV.m3u8
+#EXT-X-VERSION:1
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:0
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXTINF:6,
+segment_000.ts
+#EXTINF:6,
+segment_001.ts
+#EXTINF:6,
+segment_002.ts
+#EXTINF:6,
+segment_003.ts
+#EXTINF:6,
+segment_004.ts
+#EXTINF:6,
+segment_005.ts
+#EXTINF:6,
+segment_006.ts
+#EXTINF:6,
+segment_007.ts
+#EXTINF:6,
+segment_008.ts
+#EXTINF:6,
+segment_009.ts
 
 #EXTINF:0,Latest List
 https://dn710305.ca.archive.org/0/items/SatelliteDishHdr/SatelliteDishHdr.mp4
